@@ -4,7 +4,7 @@
   "sourceRoot": "libs/employees/feature/src",
   "prefix": "lib",
   "projectType": "library",
-  "tags": ["domain:employees", "type:feature"],
+  "tags": [],
   "targets": {
     "lint": {
       "executor": "@nx/eslint:lint"
